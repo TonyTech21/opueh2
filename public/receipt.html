@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DEMO Receipt Preview - Educational Purpose Only</title>
+    <title>Transfer Successful - Receipt</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="receipt-page">
@@ -11,7 +11,7 @@
     <div id="loadingOverlay" class="loading-overlay">
         <div class="loading-spinner">
             <div class="spinner"></div>
-            <p>Loading DEMO Receipt...</p>
+            <p>Processing Transaction...</p>
         </div>
     </div>
 
@@ -23,7 +23,7 @@
         <div class="success-icon">
             <div class="check-circle">
                 <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
-                    <circle cx="40" cy="40" r="35" fill="#4fd2b2"/>
+                    <circle cx="40" cy="40" r="35" fill="#00d4aa"/>
                     <path d="M25 40L35 50L55 30" stroke="white" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
             </div>
@@ -42,7 +42,7 @@
         <div class="action-buttons">
             <div class="action-item">
                 <div class="action-icon share-icon">
-                    <svg width="24" height="24" fill="#4fd2b2" viewBox="0 0 24 24">
+                    <svg width="24" height="24" fill="#00d4aa" viewBox="0 0 24 24">
                         <path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.50-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92s2.92-1.31 2.92-2.92S19.61 16.08 18 16.08z"/>
                     </svg>
                 </div>
@@ -51,8 +51,8 @@
             
             <div class="action-item">
                 <div class="action-icon favorite-icon">
-                    <svg width="24" height="24" fill="#4fd2b2" viewBox="0 0 24 24">
-                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                    <svg width="24" height="24" fill="#00d4aa" viewBox="0 0 24 24">
+                        <path d="M16.5 3c-1.74 0-3.41.81-4.5 2.09C10.91 3.81 9.24 3 7.5 3 4.42 3 2 5.42 2 8.5c0 3.78 3.4 6.86 8.55 11.54L12 21.35l1.45-1.32C18.6 15.36 22 12.28 22 8.5 22 5.42 19.58 3 16.5 3z"/>
                     </svg>
                 </div>
                 <span>Add to favourites</span>
@@ -60,7 +60,7 @@
             
             <div class="action-item" onclick="viewDetails()">
                 <div class="action-icon details-icon">
-                    <svg width="24" height="24" fill="#4fd2b2" viewBox="0 0 24 24">
+                    <svg width="24" height="24" fill="#00d4aa" viewBox="0 0 24 24">
                         <path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z"/>
                     </svg>
                 </div>
@@ -108,17 +108,23 @@
             </div>
         </div>
 
-        <!-- Loan banner will be an image placeholder -->
-        <div class="loan-banner-placeholder">
-            <!-- This will be replaced with your banner image -->
-            <div style="height: 120px; background: linear-gradient(45deg, #f39c12, #e74c3c); border-radius: 15px; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold;">
-                Your Loan Banner Image Goes Here
+        <div class="loan-banner">
+            <div class="loan-banner-content">
+                <div class="loan-info">
+                    <h4>Loan up to(₦)</h4>
+                    <div class="loan-amount">1,000,000</div>
+                </div>
+                <div class="loan-term">
+                    <h4>Term up to</h4>
+                    <div class="loan-days">365days</div>
+                </div>
             </div>
+            <button class="loan-cta">🔥 Test your loan amount</button>
         </div>
     </div>
 
     <script>
-        // Show loading for 4 seconds then show content
+        // Show loading for 3 seconds then show content
         setTimeout(() => {
             document.getElementById('loadingOverlay').style.display = 'none';
             document.getElementById('receiptContent').style.display = 'block';
@@ -137,17 +143,17 @@
                     console.error('Error loading transaction data:', error);
                     window.location.href = '/';
                 });
-        }, 4000);
+        }, 3000);
 
         function viewDetails() {
             // Show loading overlay
             document.getElementById('loadingOverlay').style.display = 'flex';
             document.getElementById('receiptContent').style.display = 'none';
             
-            // Navigate after 4 seconds
+            // Navigate after 3 seconds
             setTimeout(() => {
                 window.location.href = '/details';
-            }, 4000);
+            }, 3000);
         }
     </script>
 </body>

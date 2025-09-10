@@ -1,7 +1,7 @@
 {
-  "name": "cybersecurity-demo-app",
+  "name": "mobile-receipt-generator",
   "version": "1.0.0",
-  "description": "Educational cybersecurity demo application - for educational purposes only",
+  "description": "Mobile-optimized transaction receipt generator",
   "main": "server.js",
   "private": true,
   "scripts": {
@@ -10,16 +10,15 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
-    "africastalking": "^0.7.5",
-    "dotenv": "^17.2.2",
     "express": "^4.18.2",
     "express-session": "^1.17.3"
   },
   "keywords": [
-    "demo",
-    "cybersecurity",
-    "educational"
+    "receipt",
+    "mobile",
+    "transaction",
+    "generator"
   ],
-  "author": "Educational Demo",
+  "author": "Receipt Generator",
   "license": "MIT"
 }
